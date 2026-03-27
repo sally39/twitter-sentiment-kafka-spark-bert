@@ -1,0 +1,7 @@
+tweepy
+kafka-python
+pyspark==3.3.2
+transformers
+torch
+streamlit
+pandas
